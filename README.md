@@ -2,7 +2,7 @@
 
 This repository contains the programs, input graphs, filter lists, split states and logs of the computations in the
 paper, the Lean project of its Section 6 and the LaTeX source of the paper (`paper/main.tex`). The paper is archived at
-doi:10.5281/zenodo.23716510; this repository is archived at doi:10.5281/zenodo.23716511.
+doi:10.5281/zenodo.24065370; this repository is archived at doi:10.5281/zenodo.24065371.
 
 ## What is computed
 
@@ -22,9 +22,10 @@ doi:10.5281/zenodo.23716510; this repository is archived at doi:10.5281/zenodo.2
 | Section 6 | the proof in Lean: the bound from five properties of thrackles and 23 computed facts, which are checked in Lean | `lean/` (certificate data: two archives of the Zenodo record) |
 | Section 7 | the constants of the discharging (all except 51/38, which is `r_needed(10, 7)/2`) | `src/discharge.py` |
 
-A dumbbell DB(c1,c2,-k) is the union of a c1-cycle and a c2-cycle whose intersection is a path with k edges, and
-DB(c1,c2,0) is the union of two cycles with exactly one common vertex. DB(5,5,-2), DB(5,6,-2) and DB(6,10,-3) consist of
-three paths between two vertices, of lengths 2, 3, 3, of lengths 2, 3, 4 and of lengths 3, 3, 7.
+DB(c1,c2,l) denotes a generalized dumbbell in the sense of Fulek and Pach: for l > 0, two disjoint cycles of lengths c1
+and c2 joined by a path with l edges; for l = 0, a c1-cycle and a c2-cycle with exactly one common vertex; for
+l = -k < 0, a c1-cycle and a c2-cycle whose intersection is a path with k edges. DB(5,5,-2), DB(5,6,-2) and
+DB(6,10,-3) consist of three paths between two vertices, of lengths 2, 3, 3, of lengths 2, 3, 4 and of lengths 3, 3, 7.
 
 ## The method
 

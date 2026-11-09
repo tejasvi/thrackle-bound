@@ -95,7 +95,7 @@ results/theta337_hashes.txt.
 
 1. Calibration: `./thr_indep inputs/graphs/C8.txt` and likewise for the other cycles and C8p.txt (C8 with a
    pendant edge). DB66m3.txt and DB66m2.txt were run with --decide and no filter.
-2. Dumbbell inputs:
+2. Inputs for the generalized dumbbells:
    - `python3 scripts/prep_dumbbell.py K ./thr_indep D` for K = 1, 2, 3 writes DB68mK.txt and the six filters
      DB68mK_{C8,C6,C8b0,C8b1,C6a0,C6a1}.txt with their _sys.txt systems.
    - `python3 scripts/mk_dumbbell.py 8 6 K D/DB68mK_6first.txt --second-first` writes the 6-cycle-first order, which
