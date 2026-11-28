@@ -42,8 +42,8 @@
 \newcommand{\WALLSUMD}{2{,}439{,}459}
 \newcommand{\NCTEN}{6{,}059{,}712}
 \newcommand{\NCNINE}{72{,}916}
-\newcommand{\SUPPDOI}{10.5281/zenodo.24065371}
-\newcommand{\REPOURL}{https://github.com/tejasvi/thrackle-bound/tree/v5}
+\newcommand{\SUPPDOI}{10.5281/zenodo.24627848}
+\newcommand{\REPOURL}{https://github.com/tejasvi/thrackle-bound/tree/v6}
 
 \begin{document}
 
@@ -55,7 +55,7 @@
 \keywords{Thrackle, Conway's thrackle conjecture, topological graph, discharging, planarity testing, computer-assisted proof, formal verification}
 
 \begin{abstract}
-A thrackle is a drawing of a graph in the plane in which every two edges meet exactly once, either at a common endpoint or at a proper crossing. Conway conjectured that a thrackle with $n$ vertices has at most $n$ edges. We prove that a thrackle with $n\ge4$ vertices has at most $\cc(n-1)$ edges, improving the bound $\frac{18}{13}(n-1)$ obtained by T\'oth and, independently, by Scoppetto. The proof combines Xu's discharging argument with two computer searches, by the method of Fulek and Pach, showing that two generalized dumbbells in the sense of Fulek and Pach are not thrackleable: $\DB(6,8,-1)$ is a $6$-cycle and an $8$-cycle sharing one edge; $\DB(6,10,-3)$ is a $6$-cycle and a $10$-cycle sharing a path of three edges. A formal proof in Lean~4 derives the bound from five properties of thrackles and checks the computational facts it uses; Section~\ref{sec:lean} states what this proof trusts.
+A thrackle is a drawing of a graph in the plane such that every two edges meet exactly once, either at a common endpoint or at a proper crossing. Conway conjectured that a thrackle with $n$ vertices has at most $n$ edges. We prove that a thrackle with $n\ge4$ vertices has at most $\cc(n-1)$ edges, improving the earlier bound $\frac{18}{13}(n-1)$ obtained by T\'oth and, independently, by Scoppetto. The proof combines a discharging argument of Xu with two new computational results. Our computer searches, based on a method of Fulek and Pach, show that two graphs are not thrackleable: one is a $6$-cycle and an $8$-cycle sharing one edge, the other a $6$-cycle and a $10$-cycle sharing a path of three edges. These are the generalized dumbbells $\DB(6,8,-1)$ and $\DB(6,10,-3)$, in the notation of Fulek and Pach. We also prove the bound $\cc(n-1)$ in the proof assistant Lean~4, assuming five properties of thrackles; we prove these properties in the paper or take them from the literature. Everything else, including the discharging argument and the results for the two graphs above, is checked in Lean; some of these checks run as compiled code, so the formal proof relies on Lean's compiler as well as on its proof-checking kernel. Section~\ref{sec:lean} describes the formal proof.
 \end{abstract}
 
 \maketitle
